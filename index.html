@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuchol Portfolio | AISE PSU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&family=Kanit:wght@300;400;600&display=swap');
+        
+        :root {
+            --matrix-green: #00ff41;
+            --dark-bg: #0d0208;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: var(--dark-bg);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .mono { font-family: 'Fira Code', monospace; }
+
+        /* Matrix Background */
+        #matrix-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            opacity: 0.15;
+        }
+
+        .matrix-text {
+            color: var(--matrix-green);
+            text-shadow: 0 0 10px var(--matrix-green);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 255, 65, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--matrix-green);
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .btn-matrix {
+            border: 1px solid var(--matrix-green);
+            color: var(--matrix-green);
+            transition: all 0.3s;
+        }
+
+        .btn-matrix:hover {
+            background: var(--matrix-green);
+            color: var(--dark-bg);
+            box-shadow: 0 0 20px var(--matrix-green);
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="matrix-canvas"></canvas>
+
+    <nav class="fixed w-full z-50 py-6 px-8 flex justify-between items-center bg-black/50">
+        <div class="text-2xl font-bold mono matrix-text uppercase tracking-widest">
+            Anuchol.sh
+        </div>
+        <div class="space-x-8 mono text-sm hidden md:block">
+            <a href="#about" class="hover:text-green-400">./About</a>
+            <a href="#skills" class="hover:text-green-400">./Skills</a>
+            <a href="#education" class="hover:text-green-400">./Education</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center pt-20">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <div class="mb-6 inline-block p-2 rounded-full border-2 border-green-500/50">
+                <img src="DSC0E0073.JPG" alt="Anuchol" class="rounded-full w-32 h-32 object-cover">
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 mono uppercase">
+                <span class="matrix-text">Anuchol</span> Jailek
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-8 mono">
+                > Initializing AI & Smart Entity Student... <span class="animate-pulse">_</span>
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#about" class="btn-matrix px-8 py-3 rounded-md mono">View Profile</a>
+                <a href="https://github.com" class="bg-white/10 hover:bg-white/20 px-8 py-3 rounded-md mono transition">GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass-card p-8 md:p-12 rounded-3xl">
+                <h2 class="text-3xl font-bold mb-6 matrix-text mono">// ข้อมูลส่วนตัว</h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-6">
+                    สวัสดีครับ! ผมชื่อ <span class="text-white font-bold">อนุชล ใจเหล็ก</span> ปัจจุบันกำลังศึกษาอยู่ชั้นปีที่ 1 (ปีการศึกษา 2568) ในสาขา <span class="text-green-400">AISE (วิศวกรรมปัญญาประดิษฐ์และระบบอัจฉริยะ)</span> ณ วิทยาลัยการคอมพิวเตอร์ (CoC) มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตภูเก็ต (PSU)
+                </p>
+                <p class="text-lg text-gray-300">
+                    ความสนใจหลักของผมคือการพัฒนา <span class="matrix-text italic font-bold">Java Programming</span> และการนำเทคโนโลยี AI มาประยุกต์ใช้เพื่อสร้างโลกที่ดีขึ้น
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-black/40">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12 mono matrix-text">Tech_Stack.exe</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 font-mono">
+                <div class="glass-card p-8 rounded-xl">
+                    <i class="fab fa-java text-5xl text-orange-500 mb-4"></i>
+                    <h3 class="font-bold">JAVA</h3>
+                    <p class="text-xs mt-2 text-gray-500">Currently Learning</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl">
+                    <i class="fas fa-brain text-5xl text-pink-500 mb-4"></i>
+                    <h3 class="font-bold">AI Engineering</h3>
+                    <p class="text-xs mt-2 text-gray-500">Core Major</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl">
+                    <i class="fab fa-python text-5xl text-blue-400 mb-4"></i>
+                    <h3 class="font-bold">Python</h3>
+                    <p class="text-xs mt-2 text-gray-500">Data Science</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl">
+                    <i class="fas fa-code text-5xl text-green-400 mb-4"></i>
+                    <h3 class="font-bold">Algorithms</h3>
+                    <p class="text-xs mt-2 text-gray-500">Logic Building</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="education" class="py-20 text-center border-t border-green-900/50 px-4">
+        <div class="max-w-2xl mx-auto">
+            <h3 class="text-2xl font-bold mb-4 matrix-text mono">Education Status</h3>
+            <p class="text-gray-400 mb-8">
+                College of Computing (CoC) <br>
+                Prince of Songkla University (PSU), Phuket <br>
+                Academic Year 2568 (AISE Student)
+            </p>
+            <div class="flex justify-center space-x-6 text-2xl">
+                <a href="#" class="hover:text-green-400 transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-green-400 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-green-400 transition"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="mt-12 text-xs text-gray-600 mono tracking-widest uppercase">
+                &copy; 2026 Anuchol Jailek | All Rights Reserved
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const canvas = document.getElementById('matrix-canvas');
+        const ctx = canvas.getContext('2d');
+
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789$+-*/=%' ;
+        const fontSize = 16;
+        const columns = canvas.width / fontSize;
+
+        const drops = [];
+        for (let i = 0; i < columns; i++) {
+            drops[i] = 1;
+        }
+
+        function draw() {
+            ctx.fillStyle = 'rgba(13, 2, 8, 0.05)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = '#00ff41';
+            ctx.font = fontSize + 'px monospace';
+
+            for (let i = 0; i < drops.length; i++) {
+                const text = letters.charAt(Math.floor(Math.random() * letters.length));
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                drops[i]++;
+            }
+        }
+
+        setInterval(draw, 33);
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+    </script>
+</body>
+</html>
